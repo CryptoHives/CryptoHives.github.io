@@ -6,16 +6,16 @@ ML-KEM, ML-DSA and SLH-DSA (FIPS 203/204/205) mirror the names and signatures of
 
 ## Guides for coding agents
 
-- [Porting guide](https://cryptohives.github.io/Foundation/porting-to-cryptohives.html): moving existing code to all three packages
+- [Porting guide](https://raw.githubusercontent.com/CryptoHives/Foundation/main/docfx/porting-to-cryptohives.md): moving existing code to all three packages
 - [Cryptography PORTING.md](https://raw.githubusercontent.com/CryptoHives/Foundation/main/src/Security/Cryptography/PORTING.md): verified API surface, including post-quantum types and key formats
 - [Threading PORTING.md](https://raw.githubusercontent.com/CryptoHives/Foundation/main/src/Threading/PORTING.md)
 - [Memory PORTING.md](https://raw.githubusercontent.com/CryptoHives/Foundation/main/src/Memory/PORTING.md)
 
 ## Post-quantum
 
-- [KEM algorithms](https://cryptohives.github.io/Foundation/packages/security/cryptography/kem-algorithms.html): ML-KEM-512/768/1024
-- [Signature algorithms](https://cryptohives.github.io/Foundation/packages/security/cryptography/signature-algorithms.html): ML-DSA, SLH-DSA, HashML-DSA and HashSLH-DSA
-- [Erasable memory](https://cryptohives.github.io/Foundation/packages/security/cryptography/erasable-memory.html): PKCS#8 and PEM key formats without string passwords
+- [KEM algorithms](https://raw.githubusercontent.com/CryptoHives/Foundation/main/docfx/packages/security/cryptography/kem-algorithms.md): ML-KEM-512/768/1024
+- [Signature algorithms](https://raw.githubusercontent.com/CryptoHives/Foundation/main/docfx/packages/security/cryptography/signature-algorithms.md): ML-DSA, SLH-DSA, HashML-DSA and HashSLH-DSA
+- [Erasable memory](https://raw.githubusercontent.com/CryptoHives/Foundation/main/docfx/packages/security/cryptography/erasable-memory.md): PKCS#8 and PEM key formats without string passwords
 
 ## Packages
 
