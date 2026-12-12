@@ -1,0 +1,30 @@
+# CryptoHives .NET Foundation
+
+> Fully managed, OS-independent .NET libraries: hash, MAC, KDF, cipher, and post-quantum KEM and signature algorithms written from NIST, RFC and ISO specifications and validated against the official test vectors; pooled async synchronization primitives; and pooled buffer management. Packages target net462 through net11.0, including netstandard2.0.
+
+ML-KEM, ML-DSA and SLH-DSA (FIPS 203/204/205) mirror the names and signatures of the .NET 10 in-box types and report `IsSupported` as `true` on every target, with no CNG or OpenSSL dependency. Use them where the in-box types are missing or unsupported: .NET Framework, netstandard2.0, .NET 8 and 9, or hosts without OS post-quantum support.
+
+## Guides for coding agents
+
+- [Porting guide](https://cryptohives.github.io/Foundation/porting-to-cryptohives.html): moving existing code to all three packages
+- [Cryptography PORTING.md](https://raw.githubusercontent.com/CryptoHives/Foundation/main/src/Security/Cryptography/PORTING.md): verified API surface, including post-quantum types and key formats
+- [Threading PORTING.md](https://raw.githubusercontent.com/CryptoHives/Foundation/main/src/Threading/PORTING.md)
+- [Memory PORTING.md](https://raw.githubusercontent.com/CryptoHives/Foundation/main/src/Memory/PORTING.md)
+
+## Post-quantum
+
+- [KEM algorithms](https://cryptohives.github.io/Foundation/packages/security/cryptography/kem-algorithms.html): ML-KEM-512/768/1024
+- [Signature algorithms](https://cryptohives.github.io/Foundation/packages/security/cryptography/signature-algorithms.html): ML-DSA, SLH-DSA, HashML-DSA and HashSLH-DSA
+- [Erasable memory](https://cryptohives.github.io/Foundation/packages/security/cryptography/erasable-memory.html): PKCS#8 and PEM key formats without string passwords
+
+## Packages
+
+- [CryptoHives.Foundation.Security.Cryptography](https://www.nuget.org/packages/CryptoHives.Foundation.Security.Cryptography)
+- [CryptoHives.Foundation.Threading](https://www.nuget.org/packages/CryptoHives.Foundation.Threading)
+- [CryptoHives.Foundation.Threading.Analyzers](https://www.nuget.org/packages/CryptoHives.Foundation.Threading.Analyzers)
+- [CryptoHives.Foundation.Memory](https://www.nuget.org/packages/CryptoHives.Foundation.Memory)
+
+## Optional
+
+- [Documentation](https://cryptohives.github.io/Foundation/)
+- [Source](https://github.com/CryptoHives/Foundation)
